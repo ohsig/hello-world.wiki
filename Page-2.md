@@ -1,1 +1,1 @@
-Sample of subpage that can be linked from the home/main wiki page.
+Sample of subpage that can be linked from the home wiki page.
